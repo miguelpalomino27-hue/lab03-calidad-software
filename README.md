@@ -5,6 +5,7 @@ Repositorio que contiene los casos de prueba, matriz y documentos asociados.
 
 ## 📊 Matriz de Casos de Prueba
 https://docs.google.com/spreadsheets/d/1iMHQ8NlS44KPJIHRGh1sS7CtQXNA9SitbTP9m7JpbJA/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1F8wk8ba__cOQd4FKWoCz2EZRV_IZosARsMvBh-gFjSs/edit?usp=sharing
 
 ## 📁 Contenido
 - Casos de prueba documentados (Testing)
